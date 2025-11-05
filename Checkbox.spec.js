@@ -36,7 +36,7 @@ test ("checkbox", async function({page}){
         if(await expect((element).isChecked()).toBeTruthy()){
             await element.uncheck()
         }
-        await page.waitForTimeout(3000)
+        await page.waitForTimeout(2000)
 
     }
 
